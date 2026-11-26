@@ -33,8 +33,7 @@ redirect_from:
 ## Work Experience
 
 * <span class="home-entry-date">2026.03 ~ Present</span><span class="home-entry-content"><span class="home-entry-en">Research Professor, Ph.D. supervisor, University of Science and Technology of China (USTC)</span><span class="home-entry-zh">特任研究员，博士生导师，中国科学技术大学网络空间安全学院</span></span>
-* <span class="home-entry-date">2024.09 ~ 2026.03</span><span class="home-entry-content"><span class="home-entry-en">Associate Professor, Nanjing University of Posts and Telecommunications (NJUPT)</span><span class="home-entry-zh">副教授，南京邮电大学计算机学院</span></span>
-* <span class="home-entry-date">2020.10 ~ 2024.09</span><span class="home-entry-content"><span class="home-entry-en">Lecturer, Nanjing University of Posts and Telecommunications (NJUPT)</span><span class="home-entry-zh">讲师，南京邮电大学计算机学院</span></span>
+* <span class="home-entry-date">2020.10 ~ 2026.03</span><span class="home-entry-content"><span class="home-entry-en">Lecturer, then Associate Professor, School of Computer Science, Nanjing University of Posts and Telecommunications (NJUPT)</span><span class="home-entry-zh">南京邮电大学计算机学院，历任讲师、副教授</span></span>
 * <span class="home-entry-date">2019.07 ~ 2020.09</span><span class="home-entry-content"><span class="home-entry-en">Senior Engineer, Huawei Technology Co., Ltd.</span><span class="home-entry-zh">高级工程师，华为技术有限公司消费者BG</span></span>
 
 
