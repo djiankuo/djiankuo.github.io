@@ -151,7 +151,7 @@ classes: compact-text
 
 1. **[Conf-ESORICS-2022]** Lipeng Wan, Fangyu Zheng *, Guang Fan, Rong Wei, Lili Gao, Yuewu Wang, Jingqiang Lin and **Jiankuo Dong**, "A Novel High-performance Implementation of CRYSTALS-Kyber with AI Accelerator", 27th European Symposium on Research in Computer Security (ESORICS), 2022. [doi: 10.1007/978-3-031-17143-7_25](https://doi.org/10.1007/978-3-031-17143-7_25) （<strong style="color: #1565c0;">CCF B类</strong>，会议论文）
 
-1. **[Jour-计算机教育2022]** **Jiankuo Dong (董建阔)**, Fu Xiao (肖甫) *, Letian Sha（沙乐天）, "The teaching design of the cryptography practice course that integrates OBE and PBL in the context of new engineering", Computer Education (计算机教育), 2022. [doi: 10.16512/j.cnki.jsjjy.2023.01.010](https://doi.org/10.16512/j.cnki.jsjjy.2023.01.010)
+1. **[Jour-计算机教育2023]** **Jiankuo Dong (董建阔)**, Fu Xiao (肖甫) *, Letian Sha（沙乐天）, "The teaching design of the cryptography practice course that integrates OBE and PBL in the context of new engineering", Computer Education (计算机教育), 2023(1), pp. 136–140. [doi: 10.16512/j.cnki.jsjjy.2023.01.010](https://doi.org/10.16512/j.cnki.jsjjy.2023.01.010)
 
 1. **[Conf-SCI-ACNS-2022]** Guangshen Cheng, **Jiankuo Dong** *, Xinyi Ji, Bingyu Li, Haoling Fan, Pinchang Zhang, "PEPEC: Precomputed ECC Points Embedded in Certificates and Verified by CT Log Servers.", Workshop on Secure Cryptographic Implementation in the 20th International Conference on Applied Cryptography and Network Security (SCI-ACNS), 2022. [doi: 10.1007/978-3-031-16815-4_24](https://doi.org/10.1007/978-3-031-16815-4_24)
 
