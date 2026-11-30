@@ -41,7 +41,7 @@ classes: compact-text
 1. **[Jour-IEEE TC2026]** **Jiankuo Dong**, Yuze Hou, Shiqin Wang, Letian Sha, Fu Xiao, Zhenjiang Dong, Jingqiang Lin, “HIGH: Harnessing GPU Parallelism for Optimized HQC Performance”, IEEE Transactions on Computers (IEEE TC), vol. 75, no. 10, pp. 3483–3497, October 2026. [doi: 10.1109/TC.2026.3700228](https://doi.org/10.1109/TC.2026.3700228) （<strong style="color: #c62828;">CCF A类</strong>，期刊论文）
 
 
-1. **[Jour-IEEE TDSC2026]** Lingyan Xue, Haiping Huang, **Jiankuo Dong**, Fu Xiao, Shijie Zhang, “Quantum-Resistant Data Sharing Scheme with Auditability for Internet of Vehicles”, IEEE Transactions on Dependable and Secure Computing (IEEE TDSC), 2026, **accepted to appear**. [doi: 10.1109/TDSC.2026.3691470](https://doi.org/10.1109/TDSC.2026.3691470) （<strong style="color: #c62828;">CCF A类</strong>，期刊论文）
+1. **[Jour-IEEE TDSC2026]** Lingyan Xue, Haiping Huang, **Jiankuo Dong**, Fu Xiao, Shijie Zhang, “Quantum-Resistant Data Sharing Scheme with Auditability for Internet of Vehicles”, IEEE Transactions on Dependable and Secure Computing (IEEE TDSC), 2026, vol. 23, no. 4, pp. 9209–9222. [doi: 10.1109/TDSC.2026.3691470](https://doi.org/10.1109/TDSC.2026.3691470) （<strong style="color: #c62828;">CCF A类</strong>，期刊论文）
 
 1. **[Conf-CHES2026]** Yanren Chen, Fangyu Zheng *, Guang Fan, **Jiankuo Dong**, Wenxu Tang, Tian Zhou, Jingqiang Lin and Jiwu Jing, “BOLT-FHE: An Efficient Unified Framework for GPU-based TFHE Bootstrapping via On-Chip Local Tiling Strategies”, 28th International Conference on Cryptographic Hardware and Embedded Systems (CHES), published in IACR Transactions on Cryptographic Hardware and Embedded Systems (TCHES), 2026(3), pp. 198–223. [doi: 10.46586/tches.v2026.i3.198-223](https://doi.org/10.46586/tches.v2026.i3.198-223) （<strong style="color: #1565c0;">CCF B类（CHES）</strong>，会议论文）
 
@@ -67,7 +67,7 @@ classes: compact-text
 
 1. **[Jour-IEEE TII2025]** Wen Wu, **Jiankuo Dong***, Yuze Hou, Mengke Liu, Lunjie Li, Zhenjiang Dong, “RIGHT: GPU-Optimized Parallel PQC HAETAE for High-Throughput Cryptographic Acceleration”, IEEE Transactions on Industrial Informatics（IEEE TII）, 2026. [doi: 10.1109/TII.2025.3613305](https://doi.org/10.1109/TII.2025.3613305)
 
-1. **[Jour-IEEE TDSC2025]** Pinchang Zhang, Huangwenqing Shi, **Jiankuo Dong**, Ji He, Xiaohong Jiang, Fu Xiao, “Enhanced Two-Way Privacy-Preserving PHY-Layer Authentication for UAV-Assisted MIMO Systems”, IEEE Transactions on Dependable and Secure Computing（IEEE TDSC）, 2025. [doi: 10.1109/TDSC.2025.3594095](https://doi.org/10.1109/TDSC.2025.3594095) （<strong style="color: #c62828;">CCF A类</strong>，期刊论文）
+1. **[Jour-IEEE TDSC2025]** Pinchang Zhang, Huangwenqing Shi, **Jiankuo Dong**, Ji He, Xiaohong Jiang, Fu Xiao, “Enhanced Two-Way Privacy-Preserving PHY-Layer Authentication for UAV-Assisted MIMO Systems”, IEEE Transactions on Dependable and Secure Computing（IEEE TDSC）, 2025, vol. 22, no. 6, pp. 6998–7009. [doi: 10.1109/TDSC.2025.3594095](https://doi.org/10.1109/TDSC.2025.3594095) （<strong style="color: #c62828;">CCF A类</strong>，期刊论文）
 
 1. **[Jour-IEEE TII2025]** **Jiankuo Dong**, Jie Wei, Xiaoyu Hu, Zhenjiang Dong, Fuyuan Chen, Xin Hu, Jin Qi, “DDCC: Synergizing Denoising Diffusion Probabilistic Models and Curriculum-based Complexity Control for Insider Threat Detection”, IEEE Transactions on Industrial Informatics（IEEE TII）, 2025. [doi: 10.1109/TII.2025.3574417](https://doi.org/10.1109/TII.2025.3574417)
 
