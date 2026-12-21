@@ -11,7 +11,7 @@ classes: compact-text
 
 <div class="publication-note">A complete list of recent publications, with the latest work listed first.</div>
 
-1. **[Jour-IEEE TC2026]** Yijing Ning, **Jiankuo Dong**, Zhenning Gao, Fangyu Zheng, Tian Zhou, Jingqiang Lin, “OMNI: A Versatile GPU Implementation of HQC for High-Throughput and Low-Latency Scenarios”, IEEE Transactions on Computers (IEEE TC), accepted to appear (December 2026). （<strong style="color: #c62828;">CCF A类</strong>，期刊论文）
+1. **[Jour-IEEE TC2026]** Yijing Ning, **Jiankuo Dong**\*, Zhenning Gao, Fangyu Zheng, Tian Zhou, Jingqiang Lin, “OMNI: A Versatile GPU Implementation of HQC for High-Throughput and Low-Latency Scenarios”, IEEE Transactions on Computers (IEEE TC), accepted to appear (December 2026). （<strong style="color: #c62828;">CCF A类</strong>，期刊论文）
 1. **[Jour-DCN2026]** Wen Wu, **Jiankuo Dong**\*, Rui Fang, Zhenjiang Dong, Fangyu Zheng, Fu Xiao, Jingqiang Lin, “GODAS: A GPU Floating-Point Parallel Framework for Accelerating the SM2 Cryptographic Signature in Secure Communication”, Digital Communications and Networks (DCN), 2026, available online 30 November 2026 (article pre-proof). [doi: 10.1016/j.dcan.2026.11.016](https://doi.org/10.1016/j.dcan.2026.11.016) · [Publisher version](https://www.sciencedirect.com/science/article/pii/S2352864826001689) （中国通信学会 T1，期刊论文）
 
 1. **[Conf-HPCA2027]** Yijing Ning, **Jiankuo Dong**\*, Tian Zhou, Fangyu Zheng, Guang Fan, Mingzhe Zhang, Jingqiang Lin, “FORGE: FAFFT-Optimized Ring Arithmetic for GPU Execution of HQC and BIKE”, IEEE International Symposium on High-Performance Computer Architecture (HPCA), 2027, accepted to appear. （<strong style="color: #c62828;">CCF A类</strong>，会议论文）
