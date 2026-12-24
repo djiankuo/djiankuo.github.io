@@ -6,7 +6,7 @@
       <nav id="site-nav" class="greedy-nav">
         <button><div class="navicon"></div></button>
         <ul class="visible-links">
-          <li class="masthead__menu-item masthead__menu-item--lg"><a href="{{ base_path }}/"><span class="site-brand-mark">JD</span><span class="site-brand-name">{{ site.title }}</span></a></li>
+          <li class="masthead__menu-item masthead__menu-item--lg"><a href="{{ base_path }}/"><img class="site-brand-mark" src="{{ base_path }}/images/kuo-favicon.svg?v=20261224c" alt="阔" width="40" height="40"><span class="site-brand-name">{{ site.title }}</span></a></li>
           {% for link in site.data.navigation.main %}
             {% if link.url contains 'http' %}
               {% assign domain = '' %}
