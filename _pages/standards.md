@@ -8,7 +8,7 @@ classes: compact-text
 ## Supervised Students
 
 1. <span style="color: #174d86;">Xinyi Ji (Ph.D, candidate, NJUPT)</span>
-1. <span style="color: #64748b;">Kai Wang (Ph.D, candidate, graduated, NJUPT)</span>
+1. <span style="color: #23754e;">Kai Wang (Ph.D, candidate, graduated, NJUPT)</span>
 1. <span style="color: #174d86;">Fuyuan Chen (Ph.D, candidate, NJUPT)</span>
 1. <span style="color: #174d86;">Wen Wu (Ph.D, candidate, NJUPT)</span>
 1. <span style="color: #174d86;">Ruihao Dai (Ph.D, candidate, NJUPT)</span>
@@ -16,22 +16,22 @@ classes: compact-text
 1. <span style="color: #174d86;">Yijing Ning (Ph.D, candidate, USTC)</span>
 1. <span style="color: #174d86;">Xu Yang (Ph.D, candidate, USTC)</span>
 
-1. <span style="color: #64748b;">Tianyu Mao (Master, candidate, graduated, NJUPT)</span>
-1. <span style="color: #64748b;">Yiru Xiang (Master, candidate, graduated, NJUPT)</span>
-1. <span style="color: #64748b;">Sheng Lu (Master, candidate, graduated, NJUPT)</span>
-1. <span style="color: #64748b;">Kaisheng Sun (Master, candidate, graduated, NJUPT)</span>
-1. <span style="color: #64748b;">Zhenguo Zhou (Master, candidate, graduated, NJUPT)</span>
-1. <span style="color: #64748b;">Xin Ge (Master, candidate, graduated, NJUPT)</span>
-1. <span style="color: #64748b;">Hui Li (Master, candidate, graduated, NJUPT)</span>
-1. <span style="color: #64748b;">Peng Dai (Master, candidate, graduated, NJUPT)</span>
-1. <span style="color: #64748b;">Qingbo Ye (Master, candidate, graduated, NJUPT)</span>
-1. <span style="color: #64748b;">Yuehua Huang (Master, candidate, graduated, NJUPT)</span>
-1. <span style="color: #64748b;">Yusheng Fu (Master, candidate, graduated, NJUPT)</span>
-1. <span style="color: #64748b;">Gangqing Wu (Master, candidate, graduated, NJUPT)</span>
-1. <span style="color: #64748b;">Xingyu Wang (Master, candidate, graduated, NJUPT)</span>
-1. <span style="color: #64748b;">Jie Wei (Master, candidate, graduated, NJUPT)</span>
-1. <span style="color: #64748b;">Jialin Han (Master, candidate, graduated, NJUPT)</span>
-1. <span style="color: #64748b;">Shiqin Wang (Master, candidate, graduated, NJUPT)</span>
+1. <span style="color: #23754e;">Tianyu Mao (Master, candidate, graduated, NJUPT)</span>
+1. <span style="color: #23754e;">Yiru Xiang (Master, candidate, graduated, NJUPT)</span>
+1. <span style="color: #23754e;">Sheng Lu (Master, candidate, graduated, NJUPT)</span>
+1. <span style="color: #23754e;">Kaisheng Sun (Master, candidate, graduated, NJUPT)</span>
+1. <span style="color: #23754e;">Zhenguo Zhou (Master, candidate, graduated, NJUPT)</span>
+1. <span style="color: #23754e;">Xin Ge (Master, candidate, graduated, NJUPT)</span>
+1. <span style="color: #23754e;">Hui Li (Master, candidate, graduated, NJUPT)</span>
+1. <span style="color: #23754e;">Peng Dai (Master, candidate, graduated, NJUPT)</span>
+1. <span style="color: #23754e;">Qingbo Ye (Master, candidate, graduated, NJUPT)</span>
+1. <span style="color: #23754e;">Yuehua Huang (Master, candidate, graduated, NJUPT)</span>
+1. <span style="color: #23754e;">Yusheng Fu (Master, candidate, graduated, NJUPT)</span>
+1. <span style="color: #23754e;">Gangqing Wu (Master, candidate, graduated, NJUPT)</span>
+1. <span style="color: #23754e;">Xingyu Wang (Master, candidate, graduated, NJUPT)</span>
+1. <span style="color: #23754e;">Jie Wei (Master, candidate, graduated, NJUPT)</span>
+1. <span style="color: #23754e;">Jialin Han (Master, candidate, graduated, NJUPT)</span>
+1. <span style="color: #23754e;">Shiqin Wang (Master, candidate, graduated, NJUPT)</span>
 
 1. <span style="color: #174d86;">Yijie Xu (Master, candidate, NJUPT)</span>
 1. <span style="color: #174d86;">Yuze Hou (Master, candidate, NJUPT)</span>
