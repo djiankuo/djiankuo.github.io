@@ -3,7 +3,7 @@ permalink: /
 title: "Jiankuo Dong's Homepage"
 excerpt: "Jiankuo Dong's Homepage"
 author_profile: true
-classes: home
+classes: home publications-wide
 redirect_from: 
   - /about/
   - /about.html
