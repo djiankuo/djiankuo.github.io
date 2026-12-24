@@ -104,11 +104,11 @@ See [full publications](/full-publications/).
   </div>
   <div class="student-group">
     <h3>Current Master's Students</h3>
-    <p>Shiqin Wang (NJUPT) · Mingrui Qiu (NJUPT) · Zhen Xu (NJUPT) · Linfeng Zhou (NJUPT) · Lunjie Li (NJUPT) · Mengke Liu (NJUPT) · Zhechen Zhu (NJUPT) · Rui Fang (NJUPT) · Jiaqi Wang (NJUPT) · Qiyao Zhu (NJUPT) · Shengkun Zhou (NJUPT) · Yongkang Zhang (NJUPT) · Ruofei Jia (NJUPT) · Jiahan Yuan (NJUPT) · Xuecheng Liu (NJUPT) · Yajie Zhao (NJUPT) · Shuhan Yang (NJUPT) · Xianhao Tan (NJUPT) · Ziwei Xue (NJUPT) · Xiaolong Liao (NJUPT) · Yifan Liu (NJUPT) · Kehui Wang (NJUPT) · Chao Fang (NJUPT)</p>
+    <p>Mingrui Qiu (NJUPT) · Zhen Xu (NJUPT) · Linfeng Zhou (NJUPT) · Lunjie Li (NJUPT) · Mengke Liu (NJUPT) · Zhechen Zhu (NJUPT) · Rui Fang (NJUPT) · Jiaqi Wang (NJUPT) · Qiyao Zhu (NJUPT) · Shengkun Zhou (NJUPT) · Yongkang Zhang (NJUPT) · Ruofei Jia (NJUPT) · Jiahan Yuan (NJUPT) · Xuecheng Liu (NJUPT) · Yajie Zhao (NJUPT) · Shuhan Yang (NJUPT) · Xianhao Tan (NJUPT) · Ziwei Xue (NJUPT) · Xiaolong Liao (NJUPT) · Yifan Liu (NJUPT) · Kehui Wang (NJUPT) · Chao Fang (NJUPT)</p>
   </div>
   <div class="student-group student-group--alumni">
     <h3>Graduated Students</h3>
-    <p>Kai Wang (Ph.D.) (NJUPT) · Tianyu Mao (NJUPT) · Yiru Xiang (NJUPT) · Sheng Lu (NJUPT) · Kaisheng Sun (NJUPT) · Zhenguo Zhou (NJUPT) · Xin Ge (NJUPT) · Hui Li (NJUPT) · Peng Dai (NJUPT) · Qingbo Ye (NJUPT) · Yuehua Huang (NJUPT) · Yusheng Fu (NJUPT) · Gangqing Wu (NJUPT) · Xingyu Wang (NJUPT) · Jie Wei (NJUPT) · Jialin Han (NJUPT) · Yijie Xu (NJUPT) · Yuze Hou (NJUPT) · Pengbo Liu (NJUPT) · Tonggui Deng (NJUPT) · Zhijian Yuan (NJUPT) · Xusheng Qin (Master's) (NJUPT)</p>
+    <p>Kai Wang (Ph.D.) (NJUPT) · Tianyu Mao (NJUPT) · Yiru Xiang (NJUPT) · Sheng Lu (NJUPT) · Kaisheng Sun (NJUPT) · Zhenguo Zhou (NJUPT) · Xin Ge (NJUPT) · Hui Li (NJUPT) · Peng Dai (NJUPT) · Qingbo Ye (NJUPT) · Yuehua Huang (NJUPT) · Yusheng Fu (NJUPT) · Gangqing Wu (NJUPT) · Xingyu Wang (NJUPT) · Jie Wei (NJUPT) · Jialin Han (NJUPT) · Yijie Xu (NJUPT) · Yuze Hou (NJUPT) · Pengbo Liu (NJUPT) · Tonggui Deng (NJUPT) · Zhijian Yuan (NJUPT) · Xusheng Qin (Master's) (NJUPT) · Shiqin Wang (NJUPT)</p>
   </div>
 </div>
 
