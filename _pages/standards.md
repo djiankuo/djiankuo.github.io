@@ -31,8 +31,8 @@ classes: compact-text
 1. Xingyu Wang (Master, candidate, graduated, NJUPT)
 1. Jie Wei (Master, candidate, graduated, NJUPT)
 1. Jialin Han (Master, candidate, graduated, NJUPT)
+1. Shiqin Wang (Master, candidate, graduated, NJUPT)
 
-1. Shiqin Wang (Master, candidate, NJUPT)
 1. Yijie Xu (Master, candidate, NJUPT)
 1. Yuze Hou (Master, candidate, NJUPT)
 1. Pengbo Liu (Master, candidate, NJUPT)
