@@ -14,6 +14,7 @@ classes: compact-text
 1. Ruihao Dai (Ph.D, candidate, NJUPT)
 1. Siyuan Zhou (Ph.D, candidate, NJUPT)
 1. Yijing Ning (Ph.D, candidate, USTC)
+1. Xu Yang (Ph.D, candidate, USTC)
 
 1. Tianyu Mao (Master, candidate, graduated, NJUPT)
 1. Yiru Xiang (Master, candidate, graduated, NJUPT)
