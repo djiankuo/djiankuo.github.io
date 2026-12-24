@@ -108,7 +108,7 @@ See [full publications](/full-publications/).
   </div>
   <div class="student-group">
     <h3>Current Master's Students (NJUPT)</h3>
-    <p>Shiqin Wang · Mingrui Qiu · Zhen Xu · Linfeng Zhou · Lunjie Li · Mengke Liu · Zhechen Zhu · Rui Fang · Jiaqi Wang · Qiyao Zhu · Shengkun Zhou · Yongkang Zhang · Ruofei Jia · Jiahan Yuan · Xuecheng Liu · Yajie Zhao · Shuhan Yang · Xianhao Tan · Ziwei Xue · Xiaolong Liao · Yifan Liu</p>
+    <p>Shiqin Wang · Mingrui Qiu · Zhen Xu · Linfeng Zhou · Lunjie Li · Mengke Liu · Zhechen Zhu · Rui Fang · Jiaqi Wang · Qiyao Zhu · Shengkun Zhou · Yongkang Zhang · Ruofei Jia · Jiahan Yuan · Xuecheng Liu · Yajie Zhao · Shuhan Yang · Xianhao Tan · Ziwei Xue · Xiaolong Liao · Yifan Liu · Kehui Wang · Chao Fang</p>
   </div>
   <div class="student-group student-group--alumni">
     <h3>Graduated Students (NJUPT)</h3>
