@@ -319,17 +319,13 @@
   }
 
   .site-brand-mark {
-    display: inline-flex;
-    align-items: center;
-    justify-content: center;
+    display: inline-block;
     width: 2rem;
     height: 2rem;
-    border-radius: 8px;
-    background: #2563eb;
-    color: #fff;
-    font-size: 0.72em;
-    font-weight: 800;
-    letter-spacing: 0.04em;
+    border-radius: 6px;
+    background: #fff;
+    object-fit: contain;
+    flex: 0 0 auto;
   }
 
   .site-brand-name {
