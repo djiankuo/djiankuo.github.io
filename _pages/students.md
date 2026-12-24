@@ -49,11 +49,11 @@ classes: compact-text
     </div>
     <div class="roster-card">
       <div class="roster-name">Yijing Ning</div>
-      <div class="roster-meta"><span class="roster-school"><img class="roster-school-icon" src="/images/ustc-badge.svg" alt="" width="24" height="24">USTC</span><span class="roster-degree">Ph.D.</span></div>
+      <div class="roster-meta"><span class="roster-school"><img class="roster-school-icon" src="/images/ustc-badge.svg?v=20261224d" alt="" width="24" height="24">USTC</span><span class="roster-degree">Ph.D.</span></div>
     </div>
     <div class="roster-card">
       <div class="roster-name">Xu Yang</div>
-      <div class="roster-meta"><span class="roster-school"><img class="roster-school-icon" src="/images/ustc-badge.svg" alt="" width="24" height="24">USTC</span><span class="roster-degree">Ph.D.</span></div>
+      <div class="roster-meta"><span class="roster-school"><img class="roster-school-icon" src="/images/ustc-badge.svg?v=20261224d" alt="" width="24" height="24">USTC</span><span class="roster-degree">Ph.D.</span></div>
     </div>
     </div>
   </section>
@@ -154,23 +154,23 @@ classes: compact-text
     </div>
     <div class="roster-card">
       <div class="roster-name">Zhenning Gao</div>
-      <div class="roster-meta"><span class="roster-school"><img class="roster-school-icon" src="/images/ustc-badge.svg" alt="" width="24" height="24">USTC</span><span class="roster-degree">Master's</span></div>
+      <div class="roster-meta"><span class="roster-school"><img class="roster-school-icon" src="/images/ustc-badge.svg?v=20261224d" alt="" width="24" height="24">USTC</span><span class="roster-degree">Master's</span></div>
     </div>
     <div class="roster-card">
       <div class="roster-name">Shuaibo Liu</div>
-      <div class="roster-meta"><span class="roster-school"><img class="roster-school-icon" src="/images/ustc-badge.svg" alt="" width="24" height="24">USTC</span><span class="roster-degree">Master's</span></div>
+      <div class="roster-meta"><span class="roster-school"><img class="roster-school-icon" src="/images/ustc-badge.svg?v=20261224d" alt="" width="24" height="24">USTC</span><span class="roster-degree">Master's</span></div>
     </div>
     <div class="roster-card">
       <div class="roster-name">Xingyu Wu</div>
-      <div class="roster-meta"><span class="roster-school"><img class="roster-school-icon" src="/images/ustc-badge.svg" alt="" width="24" height="24">USTC</span><span class="roster-degree">Master's</span></div>
+      <div class="roster-meta"><span class="roster-school"><img class="roster-school-icon" src="/images/ustc-badge.svg?v=20261224d" alt="" width="24" height="24">USTC</span><span class="roster-degree">Master's</span></div>
     </div>
     <div class="roster-card">
       <div class="roster-name">Zhuo Tang</div>
-      <div class="roster-meta"><span class="roster-school"><img class="roster-school-icon" src="/images/ustc-badge.svg" alt="" width="24" height="24">USTC</span><span class="roster-degree">Master's</span></div>
+      <div class="roster-meta"><span class="roster-school"><img class="roster-school-icon" src="/images/ustc-badge.svg?v=20261224d" alt="" width="24" height="24">USTC</span><span class="roster-degree">Master's</span></div>
     </div>
     <div class="roster-card">
       <div class="roster-name">Liye Zhao</div>
-      <div class="roster-meta"><span class="roster-school"><img class="roster-school-icon" src="/images/ustc-badge.svg" alt="" width="24" height="24">USTC</span><span class="roster-degree">Master's</span></div>
+      <div class="roster-meta"><span class="roster-school"><img class="roster-school-icon" src="/images/ustc-badge.svg?v=20261224d" alt="" width="24" height="24">USTC</span><span class="roster-degree">Master's</span></div>
     </div>
     </div>
   </section>
