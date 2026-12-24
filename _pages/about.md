@@ -108,7 +108,7 @@ See [full publications](/full-publications/).
   </div>
   <div class="student-group student-group--alumni">
     <h3>Graduated Students</h3>
-    <p style="color: #64748b;">Kai Wang (Ph.D.) (NJUPT) · Tianyu Mao (NJUPT) · Yiru Xiang (NJUPT) · Sheng Lu (NJUPT) · Kaisheng Sun (NJUPT) · Zhenguo Zhou (NJUPT) · Xin Ge (NJUPT) · Hui Li (NJUPT) · Peng Dai (NJUPT) · Qingbo Ye (NJUPT) · Yuehua Huang (NJUPT) · Yusheng Fu (NJUPT) · Gangqing Wu (NJUPT) · Xingyu Wang (NJUPT) · Jie Wei (NJUPT) · Jialin Han (NJUPT) · Yijie Xu (NJUPT) · Yuze Hou (NJUPT) · Pengbo Liu (NJUPT) · Tonggui Deng (NJUPT) · Zhijian Yuan (NJUPT) · Xusheng Qin (Master's) (NJUPT) · Shiqin Wang (NJUPT)</p>
+    <p style="color: #23754e;">Kai Wang (Ph.D.) (NJUPT) · Tianyu Mao (NJUPT) · Yiru Xiang (NJUPT) · Sheng Lu (NJUPT) · Kaisheng Sun (NJUPT) · Zhenguo Zhou (NJUPT) · Xin Ge (NJUPT) · Hui Li (NJUPT) · Peng Dai (NJUPT) · Qingbo Ye (NJUPT) · Yuehua Huang (NJUPT) · Yusheng Fu (NJUPT) · Gangqing Wu (NJUPT) · Xingyu Wang (NJUPT) · Jie Wei (NJUPT) · Jialin Han (NJUPT) · Yijie Xu (NJUPT) · Yuze Hou (NJUPT) · Pengbo Liu (NJUPT) · Tonggui Deng (NJUPT) · Zhijian Yuan (NJUPT) · Xusheng Qin (Master's) (NJUPT) · Shiqin Wang (NJUPT)</p>
   </div>
 </div>
 
