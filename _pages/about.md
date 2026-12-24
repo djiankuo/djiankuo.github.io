@@ -13,7 +13,7 @@ redirect_from:
   <div class="home-intro-header">Research Profile</div>
   <p>I am a research professor and Ph.D. supervisor at the University of Science and Technology of China (USTC).</p>
   <p>My research focuses on applied cryptography, cryptographic engineering, and high-performance parallel computing, with particular emphasis on post-quantum cryptography, privacy-preserving computation, and efficient cryptographic implementations on heterogeneous computing platforms.</p>
-  <p>My work spans leading journals and conferences, including TIFS, TPDS, TC, TDSC, TII, TECS, USENIX Security, NDSS, HPCA, and CHES.</p>
+  <p>Selected conferences: USENIX Security, NDSS, HPCA, and CHES.<br>Selected journals: TIFS, TPDS, TC, TDSC, TII, and TECS.</p>
 </div>
 
 <div class="home-research-focus">
