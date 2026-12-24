@@ -62,6 +62,9 @@ classes: compact-text
 1. <span style="color: #174d86;">Yifan Liu (Master, candidate, NJUPT)</span>
 1. <span style="color: #174d86;">Kehui Wang (Master, candidate, NJUPT)</span>
 1. <span style="color: #174d86;">Chao Fang (Master, candidate, NJUPT)</span>
-
-
+1. <span style="color: #174d86;">Zhenning Gao (Master, candidate, USTC)</span>
+1. <span style="color: #174d86;">Shuaibo Liu (Master, candidate, USTC)</span>
+1. <span style="color: #174d86;">Xingyu Wu (Master, candidate, USTC)</span>
+1. <span style="color: #174d86;">Zhuo Tang (Master, candidate, USTC)</span>
+1. <span style="color: #174d86;">Liye Zhao (Master, candidate, USTC)</span>
 
