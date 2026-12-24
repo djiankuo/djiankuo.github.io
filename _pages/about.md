@@ -104,7 +104,7 @@ See [full publications](/full-publications/).
   </div>
   <div class="student-group">
     <h3>Current Master's Students</h3>
-    <p style="color: #174d86;">Mingrui Qiu (NJUPT) · Zhen Xu (NJUPT) · Linfeng Zhou (NJUPT) · Lunjie Li (NJUPT) · Mengke Liu (NJUPT) · Zhechen Zhu (NJUPT) · Rui Fang (NJUPT) · Jiaqi Wang (NJUPT) · Qiyao Zhu (NJUPT) · Shengkun Zhou (NJUPT) · Yongkang Zhang (NJUPT) · Ruofei Jia (NJUPT) · Jiahan Yuan (NJUPT) · Xuecheng Liu (NJUPT) · Yajie Zhao (NJUPT) · Shuhan Yang (NJUPT) · Xianhao Tan (NJUPT) · Ziwei Xue (NJUPT) · Xiaolong Liao (NJUPT) · Yifan Liu (NJUPT) · Kehui Wang (NJUPT) · Chao Fang (NJUPT)</p>
+    <p style="color: #174d86;">Mingrui Qiu (NJUPT) · Zhen Xu (NJUPT) · Linfeng Zhou (NJUPT) · Lunjie Li (NJUPT) · Mengke Liu (NJUPT) · Zhechen Zhu (NJUPT) · Rui Fang (NJUPT) · Jiaqi Wang (NJUPT) · Qiyao Zhu (NJUPT) · Shengkun Zhou (NJUPT) · Yongkang Zhang (NJUPT) · Ruofei Jia (NJUPT) · Jiahan Yuan (NJUPT) · Xuecheng Liu (NJUPT) · Yajie Zhao (NJUPT) · Shuhan Yang (NJUPT) · Xianhao Tan (NJUPT) · Ziwei Xue (NJUPT) · Xiaolong Liao (NJUPT) · Yifan Liu (NJUPT) · Kehui Wang (NJUPT) · Chao Fang (NJUPT) · Zhenning Gao (USTC) · Shuaibo Liu (USTC) · Xingyu Wu (USTC) · Zhuo Tang (USTC) · Liye Zhao (USTC)</p>
   </div>
   <div class="student-group student-group--alumni">
     <h3>Graduated Students</h3>
