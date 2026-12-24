@@ -117,7 +117,7 @@ See [full publications](/full-publications/).
 
 
 
-See [Students](/standards/).
+See [Students](/students/).
 
 ## Contact
 
