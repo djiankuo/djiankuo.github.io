@@ -2,7 +2,7 @@
 permalink: /full-publications/
 title: "Full Publications"
 author_profile: true
-classes: compact-text
+classes: compact-text publications-wide
 ---
  
 \* denotes the corresponding author.
