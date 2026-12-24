@@ -100,7 +100,7 @@ See [full publications](/full-publications/).
 <div class="student-groups">
   <div class="student-group">
     <h3>Current Ph.D. Students (USTC)</h3>
-    <p>Yijing Ning</p>
+    <p>Yijing Ning · Xu Yang</p>
   </div>
   <div class="student-group">
     <h3>Current Ph.D. Students (NJUPT)</h3>
