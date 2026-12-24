@@ -759,3 +759,10 @@
     height: 1.5rem;
   }
 }
+
+/* Wider publication column: consume the unused right-hand grid space on desktop. */
+.page.publications-wide {
+  @include breakpoint($large) {
+    padding-right: 1rem;
+  }
+}
