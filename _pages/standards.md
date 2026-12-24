@@ -32,13 +32,13 @@ classes: compact-text
 1. <span style="color: #23754e;">Jie Wei (Master, candidate, graduated, NJUPT)</span>
 1. <span style="color: #23754e;">Jialin Han (Master, candidate, graduated, NJUPT)</span>
 1. <span style="color: #23754e;">Shiqin Wang (Master, candidate, graduated, NJUPT)</span>
+1. <span style="color: #23754e;">Yijie Xu (Master, candidate, graduated, NJUPT)</span>
+1. <span style="color: #23754e;">Yuze Hou (Master, candidate, graduated, NJUPT)</span>
+1. <span style="color: #23754e;">Pengbo Liu (Master, candidate, graduated, NJUPT)</span>
+1. <span style="color: #23754e;">Tonggui Deng (Master, candidate, graduated, NJUPT)</span>
+1. <span style="color: #23754e;">Zhijian Yuan (Master, candidate, graduated, NJUPT)</span>
+1. <span style="color: #23754e;">Xusheng Qin (Master, candidate, graduated, NJUPT)</span>
 
-1. <span style="color: #174d86;">Yijie Xu (Master, candidate, NJUPT)</span>
-1. <span style="color: #174d86;">Yuze Hou (Master, candidate, NJUPT)</span>
-1. <span style="color: #174d86;">Pengbo Liu (Master, candidate, NJUPT)</span>
-1. <span style="color: #174d86;">Tonggui Deng (Master, candidate, NJUPT)</span>
-1. <span style="color: #174d86;">Zhijian Yuan (Master, candidate, NJUPT)</span>
-1. <span style="color: #174d86;">Xusheng Qin (Master, candidate, NJUPT)</span>
 1. <span style="color: #174d86;">Mingrui Qiu (Master, candidate, NJUPT)</span>
 1. <span style="color: #174d86;">Zhen Xu (Master, candidate, NJUPT)</span>
 1. <span style="color: #174d86;">Linfeng Zhou (Master, candidate, NJUPT)</span>
