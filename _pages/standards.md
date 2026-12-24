@@ -7,61 +7,61 @@ classes: compact-text
 
 ## Supervised Students
 
-1. Xinyi Ji (Ph.D, candidate, NJUPT)
-1. Kai Wang (Ph.D, candidate, graduated, NJUPT)
-1. Fuyuan Chen (Ph.D, candidate, NJUPT)
-1. Wen Wu (Ph.D, candidate, NJUPT)
-1. Ruihao Dai (Ph.D, candidate, NJUPT)
-1. Siyuan Zhou (Ph.D, candidate, NJUPT)
-1. Yijing Ning (Ph.D, candidate, USTC)
-1. Xu Yang (Ph.D, candidate, USTC)
+1. <span style="color: #174d86;">Xinyi Ji (Ph.D, candidate, NJUPT)</span>
+1. <span style="color: #64748b;">Kai Wang (Ph.D, candidate, graduated, NJUPT)</span>
+1. <span style="color: #174d86;">Fuyuan Chen (Ph.D, candidate, NJUPT)</span>
+1. <span style="color: #174d86;">Wen Wu (Ph.D, candidate, NJUPT)</span>
+1. <span style="color: #174d86;">Ruihao Dai (Ph.D, candidate, NJUPT)</span>
+1. <span style="color: #174d86;">Siyuan Zhou (Ph.D, candidate, NJUPT)</span>
+1. <span style="color: #174d86;">Yijing Ning (Ph.D, candidate, USTC)</span>
+1. <span style="color: #174d86;">Xu Yang (Ph.D, candidate, USTC)</span>
 
-1. Tianyu Mao (Master, candidate, graduated, NJUPT)
-1. Yiru Xiang (Master, candidate, graduated, NJUPT)
-1. Sheng Lu (Master, candidate, graduated, NJUPT)
-1. Kaisheng Sun (Master, candidate, graduated, NJUPT)
-1. Zhenguo Zhou (Master, candidate, graduated, NJUPT)
-1. Xin Ge (Master, candidate, graduated, NJUPT)
-1. Hui Li (Master, candidate, graduated, NJUPT)
-1. Peng Dai (Master, candidate, graduated, NJUPT)
-1. Qingbo Ye (Master, candidate, graduated, NJUPT)
-1. Yuehua Huang (Master, candidate, graduated, NJUPT)
-1. Yusheng Fu (Master, candidate, graduated, NJUPT)
-1. Gangqing Wu (Master, candidate, graduated, NJUPT)
-1. Xingyu Wang (Master, candidate, graduated, NJUPT)
-1. Jie Wei (Master, candidate, graduated, NJUPT)
-1. Jialin Han (Master, candidate, graduated, NJUPT)
-1. Shiqin Wang (Master, candidate, graduated, NJUPT)
+1. <span style="color: #64748b;">Tianyu Mao (Master, candidate, graduated, NJUPT)</span>
+1. <span style="color: #64748b;">Yiru Xiang (Master, candidate, graduated, NJUPT)</span>
+1. <span style="color: #64748b;">Sheng Lu (Master, candidate, graduated, NJUPT)</span>
+1. <span style="color: #64748b;">Kaisheng Sun (Master, candidate, graduated, NJUPT)</span>
+1. <span style="color: #64748b;">Zhenguo Zhou (Master, candidate, graduated, NJUPT)</span>
+1. <span style="color: #64748b;">Xin Ge (Master, candidate, graduated, NJUPT)</span>
+1. <span style="color: #64748b;">Hui Li (Master, candidate, graduated, NJUPT)</span>
+1. <span style="color: #64748b;">Peng Dai (Master, candidate, graduated, NJUPT)</span>
+1. <span style="color: #64748b;">Qingbo Ye (Master, candidate, graduated, NJUPT)</span>
+1. <span style="color: #64748b;">Yuehua Huang (Master, candidate, graduated, NJUPT)</span>
+1. <span style="color: #64748b;">Yusheng Fu (Master, candidate, graduated, NJUPT)</span>
+1. <span style="color: #64748b;">Gangqing Wu (Master, candidate, graduated, NJUPT)</span>
+1. <span style="color: #64748b;">Xingyu Wang (Master, candidate, graduated, NJUPT)</span>
+1. <span style="color: #64748b;">Jie Wei (Master, candidate, graduated, NJUPT)</span>
+1. <span style="color: #64748b;">Jialin Han (Master, candidate, graduated, NJUPT)</span>
+1. <span style="color: #64748b;">Shiqin Wang (Master, candidate, graduated, NJUPT)</span>
 
-1. Yijie Xu (Master, candidate, NJUPT)
-1. Yuze Hou (Master, candidate, NJUPT)
-1. Pengbo Liu (Master, candidate, NJUPT)
-1. Tonggui Deng (Master, candidate, NJUPT)
-1. Zhijian Yuan (Master, candidate, NJUPT)
-1. Xusheng Qin (Master, candidate, NJUPT)
-1. Mingrui Qiu (Master, candidate, NJUPT)
-1. Zhen Xu (Master, candidate, NJUPT)
-1. Linfeng Zhou (Master, candidate, NJUPT)
-1. Lunjie Li (Master, candidate, NJUPT)
-1. Mengke Liu (Master, candidate, NJUPT)
-1. Zhechen Zhu (Master, candidate, NJUPT)
-1. Rui Fang (Master, candidate, NJUPT)
-1. Jiaqi Wang (Master, candidate, NJUPT)
-1. Qiyao Zhu (Master, candidate, NJUPT)
-1. Shengkun Zhou (Master, candidate, NJUPT)
-1. Yongkang Zhang (Master, candidate, NJUPT)
-1. Ruofei Jia (Master, candidate, NJUPT)
-1. Jiahan Yuan (Master, candidate, NJUPT)
-1. Xuecheng Liu (Master, candidate, NJUPT)
-1. Yajie Zhao (Master, candidate, NJUPT)
-1. Shuhan Yang (Master, candidate, NJUPT)
-1. Yifan Liu (Master, candidate, NJUPT)
-1. Xianhao Tan (Master, candidate, NJUPT)
-1. Ziwei Xue (Master, candidate, NJUPT)
-1. Xiaolong Liao (Master, candidate, NJUPT)
-1. Yifan Liu (Master, candidate, NJUPT)
-1. Kehui Wang (Master, candidate, NJUPT)
-1. Chao Fang (Master, candidate, NJUPT)
+1. <span style="color: #174d86;">Yijie Xu (Master, candidate, NJUPT)</span>
+1. <span style="color: #174d86;">Yuze Hou (Master, candidate, NJUPT)</span>
+1. <span style="color: #174d86;">Pengbo Liu (Master, candidate, NJUPT)</span>
+1. <span style="color: #174d86;">Tonggui Deng (Master, candidate, NJUPT)</span>
+1. <span style="color: #174d86;">Zhijian Yuan (Master, candidate, NJUPT)</span>
+1. <span style="color: #174d86;">Xusheng Qin (Master, candidate, NJUPT)</span>
+1. <span style="color: #174d86;">Mingrui Qiu (Master, candidate, NJUPT)</span>
+1. <span style="color: #174d86;">Zhen Xu (Master, candidate, NJUPT)</span>
+1. <span style="color: #174d86;">Linfeng Zhou (Master, candidate, NJUPT)</span>
+1. <span style="color: #174d86;">Lunjie Li (Master, candidate, NJUPT)</span>
+1. <span style="color: #174d86;">Mengke Liu (Master, candidate, NJUPT)</span>
+1. <span style="color: #174d86;">Zhechen Zhu (Master, candidate, NJUPT)</span>
+1. <span style="color: #174d86;">Rui Fang (Master, candidate, NJUPT)</span>
+1. <span style="color: #174d86;">Jiaqi Wang (Master, candidate, NJUPT)</span>
+1. <span style="color: #174d86;">Qiyao Zhu (Master, candidate, NJUPT)</span>
+1. <span style="color: #174d86;">Shengkun Zhou (Master, candidate, NJUPT)</span>
+1. <span style="color: #174d86;">Yongkang Zhang (Master, candidate, NJUPT)</span>
+1. <span style="color: #174d86;">Ruofei Jia (Master, candidate, NJUPT)</span>
+1. <span style="color: #174d86;">Jiahan Yuan (Master, candidate, NJUPT)</span>
+1. <span style="color: #174d86;">Xuecheng Liu (Master, candidate, NJUPT)</span>
+1. <span style="color: #174d86;">Yajie Zhao (Master, candidate, NJUPT)</span>
+1. <span style="color: #174d86;">Shuhan Yang (Master, candidate, NJUPT)</span>
+1. <span style="color: #174d86;">Yifan Liu (Master, candidate, NJUPT)</span>
+1. <span style="color: #174d86;">Xianhao Tan (Master, candidate, NJUPT)</span>
+1. <span style="color: #174d86;">Ziwei Xue (Master, candidate, NJUPT)</span>
+1. <span style="color: #174d86;">Xiaolong Liao (Master, candidate, NJUPT)</span>
+1. <span style="color: #174d86;">Yifan Liu (Master, candidate, NJUPT)</span>
+1. <span style="color: #174d86;">Kehui Wang (Master, candidate, NJUPT)</span>
+1. <span style="color: #174d86;">Chao Fang (Master, candidate, NJUPT)</span>
 
 
 
