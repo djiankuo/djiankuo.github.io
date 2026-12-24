@@ -60,6 +60,8 @@ classes: compact-text
 1. Ziwei Xue (Master, candidate, NJUPT)
 1. Xiaolong Liao (Master, candidate, NJUPT)
 1. Yifan Liu (Master, candidate, NJUPT)
+1. Kehui Wang (Master, candidate, NJUPT)
+1. Chao Fang (Master, candidate, NJUPT)
 
 
 
